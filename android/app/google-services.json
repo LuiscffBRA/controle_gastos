@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387879050178",
+    "project_id": "controle-gastos-e4524",
+    "storage_bucket": "controle-gastos-e4524.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387879050178:android:bde0ad32b36c3ce093545b",
+        "android_client_info": {
+          "package_name": "com.example.controle_gastos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ5LSTYZLzcHyzTUp6Q7BZ34Uy-ViIz5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
